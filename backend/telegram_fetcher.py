@@ -44,6 +44,7 @@ URL_BLACKLIST = [
     "whatsapp.com", "whatsapp.net", "wa.me", "wa.link",
     "discord.gg", "discord.com", "discordapp.com",
     "bit.ly", "tinyurl.com", "shorturl.at", "shorturl.com",
+    "balaji99.life",
 ]
 
 
