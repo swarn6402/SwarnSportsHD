@@ -11,7 +11,8 @@ const blockedLinkHosts = [
   "t.me", "telegram.me", "telegram.org", "telegram.dog", "tg.me",
   "whatsapp.com", "whatsapp.net", "wa.me", "wa.link",
   "discord.gg", "discord.com", "discordapp.com",
-  "bit.ly", "tinyurl.com", "shorturl.at", "shorturl.com"
+  "bit.ly", "tinyurl.com", "shorturl.at", "shorturl.com",
+  "balaji99.life"
 ];
 
 function isAllowedStreamUrl(value) {
